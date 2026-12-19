@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+dataset/raw/
+dataset/processed/landmarks_training.csv
+dataset/processed/landmarks_testing.csv
+models/*.pkl
